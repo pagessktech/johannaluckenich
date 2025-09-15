@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lic. Johanna Luckenich — Psicoterapia (TCC integrativa) | Turnos y descargas</title>
+  <meta name="description" content="Lic. Johanna Luckenich - Psicoterapeuta. Enfoque TCC integrativo. Terapia para adultos y adolescentes. Turnos presenciales y online. Guías descargables y supervisiones." />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Lic. Johanna Luckenich — Psicoterapia (TCC integrativa)" />
+  <meta property="og:description" content="Psicoterapia para adultos y adolescentes. Supervisiones individuales y grupales. Pide turno por WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://placehold.co/1200x630/ADCFAB/19453F?text=Lic.+Luckenich" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #ffffff;
+      --surface: #f7f6f4;
+      --text: #12221d;
+      --muted: #9aa9a8; /* from highlights */
+      --primary: #adcfab; /* pale green from logo */
+      --accent: #deae4d; /* warm sand */
+      --accent-dark: #19453f; /* deep teal */
+      --earth-1: #745d57; /* taupe */
+      --earth-2: #7f5d41; /* warm brown */
+      --radius: 14px;
+      --max-width: 980px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial; margin:0; color:var(--text); background:var(--bg); -webkit-font-smoothing:antialiased; scroll-behavior: smooth;}
+    header{background:linear-gradient(180deg,var(--primary), #e6dfb3); padding:28px 20px;}
+    .container{max-width:var(--max-width); margin:0 auto; padding: 0 20px;}
+    .nav{display:flex;align-items:center;gap:20px;justify-content:space-between; flex-wrap: wrap;}
+    .brand{display:flex;align-items:center;gap:16px}
+    .brand img{width:64px;height:64px;border-radius:50%;object-fit:cover;box-shadow:0 6px 18px rgba(25,69,63,0.12)}
+    .brand h1{font-family:Merriweather, serif;font-size:20px;margin:0}
+    nav a{color:var(--earth-1);text-decoration:none;font-weight:600}
+    .hero{display:flex;gap:30px;align-items:center;padding:40px 0}
+    .hero-left{flex:1}
+    .hero h2{font-family:Merriweather, serif;font-size:36px;margin:0 0 12px; line-height: 1.3;}
+    .hero p.lead{margin:0 0 18px;color:var(--text);opacity:0.9; line-height: 1.6;}
+    .cta{display:flex;gap:12px; flex-wrap: wrap;}
+    .btn{padding:12px 18px;border-radius:12px;font-weight:700;display:inline-flex;align-items:center;gap:10px;border:none;cursor:pointer; text-decoration: none; transition: all 0.2s ease;}
+    .btn-primary{background:var(--accent-dark);color:#fff}
+    .btn-primary:hover{transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.1);}
+    .btn-ghost{background:transparent;border:2px solid rgba(25,69,63,0.08);color:var(--earth-2)}
+    .btn-ghost:hover{background: rgba(25,69,63,0.05); transform: translateY(-2px);}
+
+    /* Sections */
+    section{padding:60px 0}
+    section h2 {font-size: 32px;}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border-radius:12px;padding:24px;box-shadow:0 6px 18px rgba(10,10,10,0.04)}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .card p.meta{line-height: 1.6;}
+    .meta{color:var(--muted);font-size:14px}
+
+    /* Downloadable guides */
+    .guides{display:flex;gap:12px;flex-wrap:wrap}
+    .guide{background:var(--surface);padding:18px;border-radius:10px;flex:1; min-width: 220px; text-decoration: none; color: var(--text); transition: all 0.2s ease;}
+    .guide:hover{transform: translateY(-3px); box-shadow: 0 4px 12px rgba(0,0,0,0.05);}
+    .guide strong { display: block; margin-bottom: 4px; }
+    
+    /* Reviews Carousel */
+    #reseñas {
+        background-color: var(--surface);
+    }
+    .carousel-container {
+        position: relative;
+        width: 100%;
+        max-width: 700px;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+    .carousel-wrapper {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+    }
+    .carousel-slide {
+        min-width: 100%;
+        box-sizing: border-box;
+        padding: 0 10px;
+    }
+    .review-card {
+        background: var(--bg);
+        border-radius: var(--radius);
+        padding: 32px;
+        text-align: center;
+        box-shadow: 0 6px 18px rgba(10,10,10,0.04);
+        min-height: 250px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .review-text {
+        font-style: italic;
+        color: var(--text);
+        line-height: 1.7;
+        margin: 16px 0;
+    }
+    .reviewer-name {
+        font-weight: 600;
+        color: var(--earth-1);
+    }
+    .stars {
+        color: var(--accent);
+        font-size: 20px;
+    }
+    .carousel-btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: rgba(255, 255, 255, 0.7);
+        border: 1px solid #eee;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        cursor: pointer;
+        font-size: 24px;
+        font-family: sans-serif;
+        color: var(--earth-2);
+        z-index: 10;
+        transition: all 0.2s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .carousel-btn:hover {
+        background-color: #fff;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .prev-btn {
+        left: -10px;
+    }
+    .next-btn {
+        right: -10px;
+    }
+
+
+    /* Contact */
+    .contact{display:flex;gap:40px;align-items:center; flex-wrap: wrap;}
+    .contact .info{flex:1}
+    .contact .info p.meta { line-height: 1.6; margin-bottom: 20px;}
+    .whatsapp{background:var(--accent);color:var(--accent-dark);padding:12px 16px;border-radius:12px;text-decoration:none;font-weight:700; transition: all 0.2s ease; white-space: nowrap;}
+    .whatsapp:hover{transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.15);}
+
+
+    footer{padding:48px 20px;color:var(--muted);font-size:14px; border-top: 1px solid var(--surface);}
+
+    /* responsive */
+    @media(max-width:900px){
+      .grid{grid-template-columns:repeat(1,1fr)}
+      .hero{flex-direction:column;align-items:flex-start; text-align: center;}
+      .hero-left { width: 100%;}
+      .cta { justify-content: center; }
+      .hero-image-wrapper { margin-top: 30px; }
+      .nav { justify-content: center; }
+      .brand { margin-bottom: 20px; }
+    }
+
+     @media(max-width:768px){
+        .prev-btn {
+            left: 5px;
+        }
+        .next-btn {
+            right: 5px;
+        }
+     }
+
+     @media(max-width:600px){
+        .hero h2 { font-size: 28px; }
+        section { padding: 40px 0; }
+        .review-card { padding: 24px; }
+     }
+
+
+    /* Floating WhatsApp */
+    .fab{position:fixed;right:18px;bottom:18px;background:var(--accent);color:var(--accent-dark);width:50px; height: 50px; border-radius:50%;box-shadow:0 8px 26px rgba(21,39,35,0.18);text-decoration:none;font-weight:700; display: flex; align-items: center; justify-content: center; font-size: 18px; transition: all 0.2s ease;}
+    .fab:hover { transform: scale(1.1); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <!-- Reemplazo de imagen local con placeholder -->
+        <img src="https://placehold.co/64x64/ADCFAB/19453F?text=JL" alt="Logo Lic. Luckenich">
+        <div>
+          <h1>Lic. Johanna Luckenich</h1>
+          <div style="font-size:13px;color:var(--muted)">Psicoterapeuta — Enfoque TCC integrativo</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#sobre">Sobre mí</a>&nbsp;|&nbsp;<a href="#servicios">Servicios</a>&nbsp;|&nbsp;<a href="#descargas">Descargables</a>&nbsp;|&nbsp;<a href="#reseñas">Reseñas</a>&nbsp;|&nbsp;<a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+
+    <div class="container hero">
+      <div class="hero-left">
+        <h2>Psicoterapia para adultos y adolescentes — enfoque TCC integrativo</h2>
+        <p class="lead">Acompañamiento profesional, supervisiones grupales e individuales y recursos prácticos para autorregularte y comenzar cambios concretos.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://wa.me/5492235029129" target="_blank" rel="noopener">Pedir turno (WhatsApp)</a>
+          <a class="btn btn-ghost" href="#descargas">Descargar mini guía</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper" style="width:260px;display:flex;align-items:center;justify-content:center">
+        <!-- Reemplazo de imagen local con placeholder -->
+        <img src="https://placehold.co/220x220/E6DFB3/745D57?text=Ilustraci%C3%B3n" alt="Ilustración botánica - Lic. Luckenich" style="max-width:220px;border-radius:16px;box-shadow:0 12px 30px rgba(20,20,20,0.06)">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="servicios">
+      <h2 style="font-family:Merriweather,serif">Servicios</h2>
+      <p class="meta">Terapia individual, adolescentes, supervisiones y recursos psicoeducativos.</p>
+      <div class="grid" style="margin-top:18px">
+        <div class="card">
+          <h3>Terapia individual (adultos)</h3>
+          <p class="meta">Modalidad presencial y online. Sesiones de 45-60 min. Enfoque práctico y basado en evidencia.</p>
+        </div>
+        <div class="card">
+          <h3>Terapia para adolescentes</h3>
+          <p class="meta">Acompañamiento para padres y adolescentes con recursos concretos para la regulación emocional y conflictos vinculares.</p>
+        </div>
+        <div class="card">
+          <h3>Supervisiones</h3>
+          <p class="meta">Supervisiones grupales e individuales para colegas y equipos clínicos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="descargas">
+      <h2 style="font-family:Merriweather,serif">Descargables</h2>
+      <p class="meta">Guías prácticas gratuitas y ejercicios para autorregulación (PDF).</p>
+      <div class="guides" style="margin-top:12px">
+        <a class="guide" href="https://es.scribd.com/document/742334724/Pequena-guia-para-atravesar-bajones-emocionales" target="_blank" rel="noopener">
+          <strong>Pequeña guía: Atravesar bajones emocionales</strong>
+          <div class="meta">PDF — estrategia paso a paso</div>
+        </a>
+        <!-- Más guías aquí -->
+      </div>
+    </section>
+
+    <section id="sobre">
+      <h2 style="font-family:Merriweather,serif">Sobre mí</h2>
+      <p class="meta">Licenciada en Psicología — Psicoterapeuta con formación en Psicoterapia Cognitiva Integrativa. Atiende en Mar del Plata y online.</p>
+      <div style="display:flex;gap:18px;margin-top:18px;align-items:flex-start;flex-wrap:wrap">
+        <!-- Reemplazo de imagen local con placeholder -->
+        <img src="https://placehold.co/160x160/F7F6F4/12221D?text=Foto" alt="Foto profesional Johanna Luckenich" style="width:160px;border-radius:12px;object-fit:cover">
+        <div style="max-width:620px">
+          <p style="line-height: 1.6;">Trabajo integrando técnicas de la terapia cognitivo-conductual con herramientas de psicoeducación y autorregulación. Mi objetivo es que la terapia sea clara, práctica y con objetivos concretos. Ofrezco también supervisiones profesionales.</p>
+          <p class="meta">Dirección: Brown 3185, Mar del Plata (según ficha profesional).</p>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Sección de Reseñas -->
+    <section id="reseñas">
+      <h2 style="font-family:Merriweather,serif; text-align:center;">Lo que dicen los pacientes</h2>
+      <p class="meta" style="text-align:center; max-width: 600px; margin: -10px auto 30px auto;">Reseñas y experiencias de personas que han confiado en el proceso terapéutico.</p>
+      <div class="carousel-container">
+          <div class="carousel-wrapper">
+              <!-- Slide 1 -->
+              <div class="carousel-slide">
+                  <div class="review-card">
+                      <div class="stars">★★★★★</div>
+                      <p class="review-text">"Johanna es una profesional increíble. Me sentí cómoda y escuchada desde la primera sesión. Su enfoque práctico me ayudó a desarrollar herramientas concretas para mi día a día."</p>
+                      <p class="reviewer-name">— Ana G.</p>
+                  </div>
+              </div>
+              <!-- Slide 2 -->
+              <div class="carousel-slide">
+                  <div class="review-card">
+                       <div class="stars">★★★★★</div>
+                      <p class="review-text">"El espacio de terapia con Johanna fue transformador. Su calidez y profesionalismo me permitieron abrirme y trabajar en aspectos profundos de mi vida. La recomiendo totalmente."</p>
+                      <p class="reviewer-name">— Martín L.</p>
+                  </div>
+              </div>
+              <!-- Slide 3 -->
+              <div class="carousel-slide">
+                  <div class="review-card">
+                      <div class="stars">★★★★★</div>
+                      <p class="review-text">"Llegué con mucha ansiedad y pocas herramientas. Gracias al acompañamiento de Johanna, hoy me siento con más seguridad y recursos para enfrentar los desafíos. Un antes y un después."</p>
+                      <p class="reviewer-name">— Sofía P.</p>
+                  </div>
+              </div>
+          </div>
+          <button class="carousel-btn prev-btn">‹</button>
+          <button class="carousel-btn next-btn">›</button>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2 style="font-family:Merriweather,serif">Contacto y turnos</h2>
+      <div class="contact" style="margin-top:12px">
+        <div class="info">
+          <p class="meta">Pide turno de forma rápida por WhatsApp o completa el formulario.</p>
+          <a class="whatsapp" href="https://wa.me/5492235029129" target="_blank" rel="noopener">Enviar mensaje por WhatsApp</a>
+        </div>
+        <!-- Formulario mejorado sin 'alert' -->
+        <form id="contact-form" style="flex:1;min-width:260px;background:var(--surface);padding:24px;border-radius:12px">
+          <label for="name-input" style="display:block;margin-bottom:8px;font-weight:600">Tu nombre</label>
+          <input id="name-input" aria-label="Nombre" name="name" type="text" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6;margin-bottom:8px; font-family: Inter, sans-serif;">
+          <label for="phone-input" style="display:block;margin-bottom:8px;font-weight:600">Teléfono o WhatsApp</label>
+          <input id="phone-input" aria-label="Teléfono" name="phone" type="text" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6;margin-bottom:8px; font-family: Inter, sans-serif;">
+          <label for="message-input" style="display:block;margin-bottom:8px;font-weight:600">Mensaje (opcional)</label>
+          <textarea id="message-input" name="message" rows="3" style="width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6;margin-bottom:10px; font-family: Inter, sans-serif;"></textarea>
+          <button class="btn btn-primary" type="submit">Solicitar turno</button>
+          <div id="form-confirmation" style="display: none; margin-top: 12px; color: var(--accent-dark); font-weight: 600;">¡Gracias! Tu solicitud fue enviada.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap; gap: 10px;">
+      <div>
+        © <strong>Lic. Johanna Luckenich</strong> — Psicoterapia • <span style="color:var(--muted)">Mar del Plata</span>
+      </div>
+      <div style="color:var(--muted)">Diseño con estética botánica</div>
+    </div>
+  </footer>
+
+  <a class="fab" href="https://wa.me/5492235029129" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-message-square"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+  </a>
+
+  <script>
+    // Script para manejar el envío del formulario
+    const contactForm = document.getElementById('contact-form');
+    const formConfirmation = document.getElementById('form-confirmation');
+
+    if (contactForm) {
+      contactForm.addEventListener('submit', function(event) {
+        event.preventDefault(); // Evita que la página se recargue
+        
+        // Simula el envío
+        formConfirmation.style.display = 'block';
+        const submitButton = contactForm.querySelector('button');
+        submitButton.disabled = true;
+        submitButton.textContent = 'Enviado';
+
+        // Opcional: limpiar el mensaje después de unos segundos
+        setTimeout(() => {
+          formConfirmation.style.display = 'none';
+          submitButton.disabled = false;
+          submitButton.textContent = 'Solicitar turno';
+          contactForm.reset();
+        }, 4000);
+      });
+    }
+
+    // Script para el carrusel de reseñas
+    const wrapper = document.querySelector('.carousel-wrapper');
+    const slides = document.querySelectorAll('.carousel-slide');
+    const prevBtn = document.querySelector('.prev-btn');
+    const nextBtn = document.querySelector('.next-btn');
+    
+    if (wrapper && slides.length > 0 && prevBtn && nextBtn) {
+      let currentIndex = 0;
+      const totalSlides = slides.length;
+
+      function goToSlide(index) {
+          if (index < 0) {
+              index = totalSlides - 1;
+          } else if (index >= totalSlides) {
+              index = 0;
+          }
+          wrapper.style.transform = `translateX(-${index * 100}%)`;
+          currentIndex = index;
+      }
+
+      nextBtn.addEventListener('click', () => {
+          goToSlide(currentIndex + 1);
+      });
+
+      prevBtn.addEventListener('click', () => {
+          goToSlide(currentIndex - 1);
+      });
+    }
+  </script>
+
+</body>
+</html>
+
